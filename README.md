@@ -72,6 +72,3 @@ Student developer who has an interest in low level systems development/binary an
 Based in Latvia.
 
 ---
-
-## contact
-Discord : manualmapped
