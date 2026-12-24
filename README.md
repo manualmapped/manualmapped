@@ -1,74 +1,13 @@
-Hi, i'm manualmapped
+# manualmapped
 
-I am a low level developer with focus on C++ (systems programming), assembly (x86 / x64) and binary analysis. In addition to developing high performance software i also do defensive security research for making software robust.
+I build Windows software in C++. I’m interested in the point where a library builds successfully but an application still can’t use it.
 
----
+Right now I’m testing how Windows developers consume C++ packages through vcpkg and CMake. I start with a small program, compare Debug and Release builds with MSVC, and check what the package actually installs.
 
-## technical Experience
+## What I work with
 
-| area | years of Experience |
-| ---------------------------- | --------------------------------------------- |
-| c++ | > 5 years - systems programming, Memory management, multithreaded, optimize. |
-| x86/x64 assembly | > 2 years - debugging, low level analysis, Compiler output analysis. |
-| binary analysis | static and dynamic analysis, debugging, runtime inspection. |
-| security research | Vulnerability analysis, hardening, defensive research. |
-| windows internals | PE format, loader internals, Process structure/runtime behavior. |
+- **Native development** — C++, Win32, x86 and x64 assembly
+- **Builds and debugging** — Visual Studio, MSBuild, CMake and WinDbg
+- **Current focus** — reproducible bug reports, packaging and regression tests
 
----
-
-## focus areas
-
-### systems programming
-Native windows applications/libraries.
-Performance critical software.
-Memory management/runtime behavior.
-Compiler/linker behavior.
-PE format/loader internals.
-Process/thread internals.
-
-### binary analysis & debugging
-Static/dynamic analysis.
-Binary instrumentation.
-Disassembling/debugging.
-Compiler output analysis.
-Utility tooling/native utilities.
-Educational low-level research.
-
-### defensive security research
-Software hardening.
-Integrity verification.
-Anti-tampering research.
-Debugging protection mechanisms.
-Code protection research.
-Vulnerability analysis.
-Secure design practices.
-
----
-
-## technology stack
-
-| category | technologies |
-| -------------------------- | ------------------------------------------------------------------ |
-| programming languages | c++, c#, x86/x64 assembly. |
-| analysis tools | IDA Pro, Ghidra, Binary Ninja, x64dbg, WinDbg, dnspy. |
-| dev tools | Visual Studio, vs code, sublime text. |
-| Build Systems | CMake, MSBuild, make. |
-| platform | windows. |
-| version control | git, github. |
-
----
-
-## interests
-Low level systems programming.
-Windows Internals/binary analysis/Performance optimization.
-Native tooling/defensive security research/software architecture.
-Reverse engineering education.
-
----
-
-## about
-Student developer who has an interest in low level systems development/binary analysis/defensive security research.
-
-Based in Latvia.
-
----
+I’m based in Latvia. For questions about a specific project, please use its issue tracker.
