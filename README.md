@@ -1,13 +1,19 @@
-# manualmapped
+# Hi, I work on native Windows software
 
-I build Windows software in C++. I’m interested in the point where a library builds successfully but an application still can’t use it.
+C++ developer based in Latvia. I fix bugs in open-source libraries and build tools, and I test each fix before I send it.
 
-Right now I’m testing how Windows developers consume C++ packages through vcpkg and CMake. I start with a small program, compare Debug and Release builds with MSVC, and check what the package actually installs.
+## Merged upstream
 
-## What I work with
+- **toml++**: [compare `value<std::string>` with wide and `char8_t` strings](https://github.com/marzer/tomlplusplus/pull/349)
+- **vcpkg**: [keep the installed opentelemetry-cpp SDK configuration headers](https://github.com/microsoft/vcpkg/pull/55962)
+- **vcpkg**: [stop setting `SDL_UNIX_CONSOLE_BUILD` on Windows for sdl3](https://github.com/microsoft/vcpkg/pull/55963)
 
-- **Native development** — C++, Win32, x86 and x64 assembly
-- **Builds and debugging** — Visual Studio, MSBuild, CMake and WinDbg
-- **Current focus** — reproducible bug reports, packaging and regression tests
+[All my pull requests](https://github.com/search?q=author%3Amanualmapped+is%3Apr&type=pullrequests)
 
-I’m based in Latvia. For questions about a specific project, please use its issue tracker.
+## Focus
+
+- **Native development**: C++, Win32, x86 and x64 assembly
+- **Builds and debugging**: MSVC, MSBuild, CMake, WinDbg
+- **Contributions**: reproducible bug reports, small fixes, regression tests
+
+For questions about a project, please use its issue tracker.
