@@ -1,27 +1,54 @@
-# manualmapped
+<div align="center">
 
-**Windows systems developer. C++ and native tooling.**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=170&section=header&text=manualmapped&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Windows%20systems%20developer&descAlignY=58&descSize=18" width="100%" alt="manualmapped, Windows systems developer" />
 
-I like the layer where programs meet the operating system: memory, processes, debuggers and build systems. I also fix bugs in open-source libraries.
+**I work where C++ meets the operating system: memory, processes, the PE format and debugging.**
 
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Windows](https://img.shields.io/badge/Win32-0078D4?style=flat-square)
-![Assembly](https://img.shields.io/badge/x86%2Fx64_asm-525252?style=flat-square)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
-![MSVC](https://img.shields.io/badge/MSVC-5C2D91?style=flat-square)
-![WinDbg](https://img.shields.io/badge/WinDbg-2F2F2F?style=flat-square)
+![C++](https://img.shields.io/badge/C++17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Win32](https://img.shields.io/badge/Win32-0078D4?style=for-the-badge)
+![Assembly](https://img.shields.io/badge/x64_ASM-525252?style=for-the-badge)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+![WinDbg](https://img.shields.io/badge/WinDbg-2F2F2F?style=for-the-badge)
 
-## Projects
+</div>
 
-| Project | What it does |
-|---|---|
-| [**memtracer**](https://github.com/manualmapped/memtracer) | Traces heap allocations in a running Windows process, finds leaks and ranks call sites |
-| [**advanced-taskmgr**](https://github.com/manualmapped/advanced-taskmgr) | Console task manager: search, suspend, resume and end processes and drivers |
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [UserMode-Memory-R-W](https://github.com/manualmapped/UserMode-Memory-R-W)
+Header-only C++17 library for process memory access, with typed reads and writes, explicit access modes, precise error reporting and benchmarks.
+
+</td>
+<td width="50%" valign="top">
+
+### [memtracer](https://github.com/manualmapped/memtracer)
+Heap allocation tracer for running Windows processes. Hooks the allocator, shows a live view, finds leaks and ranks call sites.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [memloader](https://github.com/manualmapped/memloader)
+Manual PE loader. Maps an executable from memory: headers, sections, relocations and imports.
+
+</td>
+<td width="50%" valign="top">
+
+### [BreakpointTrap](https://github.com/manualmapped/BreakpointTrap)
+Small debugger detection library that times breakpoint exception handling through a vectored exception handler.
+
+</td>
+</tr>
+</table>
 
 ## Open source
 
-Contributor to [toml++](https://github.com/marzer/tomlplusplus/pull/349) and [vcpkg](https://github.com/microsoft/vcpkg/pull/55963). See [all my pull requests](https://github.com/search?q=author%3Amanualmapped+is%3Apr&type=pullrequests).
+I enjoy reading other people's code, reproducing bugs and sending small fixes with tests.
 
----
-
-Based in Latvia.
+<div align="center">
+<sub>Based in Latvia</sub>
+</div>
