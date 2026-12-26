@@ -1,19 +1,27 @@
-# Hi, I work on native Windows software
+# manualmapped
 
-C++ developer based in Latvia. I fix bugs in open-source libraries and build tools, and I test each fix before I send it.
+**Windows systems developer. C++ and native tooling.**
 
-## Merged upstream
+I like the layer where programs meet the operating system: memory, processes, debuggers and build systems. I also contribute fixes to open-source libraries that I find something broken in.
 
-- **toml++**: [compare `value<std::string>` with wide and `char8_t` strings](https://github.com/marzer/tomlplusplus/pull/349)
-- **vcpkg**: [keep the installed opentelemetry-cpp SDK configuration headers](https://github.com/microsoft/vcpkg/pull/55962)
-- **vcpkg**: [stop setting `SDL_UNIX_CONSOLE_BUILD` on Windows for sdl3](https://github.com/microsoft/vcpkg/pull/55963)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Windows](https://img.shields.io/badge/Win32-0078D4?style=flat-square)
+![Assembly](https://img.shields.io/badge/x86%2Fx64_asm-525252?style=flat-square)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+![MSVC](https://img.shields.io/badge/MSVC-5C2D91?style=flat-square)
+![WinDbg](https://img.shields.io/badge/WinDbg-2F2F2F?style=flat-square)
 
-[All my pull requests](https://github.com/search?q=author%3Amanualmapped+is%3Apr&type=pullrequests)
+## Projects
 
-## Focus
+| Project | What it does |
+|---|---|
+| [**memtracer**](https://github.com/manualmapped/memtracer) | Traces heap allocations in a running Windows process, finds leaks and ranks call sites |
+| [**advanced-taskmgr**](https://github.com/manualmapped/advanced-taskmgr) | Console task manager: search, suspend, resume and end processes and drivers |
 
-- **Native development**: C++, Win32, x86 and x64 assembly
-- **Builds and debugging**: MSVC, MSBuild, CMake, WinDbg
-- **Contributions**: reproducible bug reports, small fixes, regression tests
+## Open source
 
-For questions about a project, please use its issue tracker.
+Contributor to [toml++](https://github.com/marzer/tomlplusplus/pull/349) and [vcpkg](https://github.com/microsoft/vcpkg/pull/55963). See [all my pull requests](https://github.com/search?q=author%3Amanualmapped+is%3Apr&type=pullrequests).
+
+---
+
+Based in Latvia.
