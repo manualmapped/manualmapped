@@ -2,7 +2,7 @@
 
 **Windows systems developer. C++ and native tooling.**
 
-I like the layer where programs meet the operating system: memory, processes, debuggers and build systems. I also contribute fixes to open-source libraries that I find something broken in.
+I like the layer where programs meet the operating system: memory, processes, debuggers and build systems. I also fix bugs in open-source libraries.
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Windows](https://img.shields.io/badge/Win32-0078D4?style=flat-square)
